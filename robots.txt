@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://longmonttreeguys.com/sitemap.xml
